@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+<rect width="800" height="600" fill="#F9E9D9"/>
+<circle cx="620" cy="150" r="90" fill="#F6CE7B"/>
+<g stroke="#F6CE7B" stroke-width="8" stroke-linecap="round">
+  <path d="M620 20v34M620 246v34M490 150h34M716 150h34M528 58l24 24M688 218l24 24M712 58l-24 24M552 218l-24 24"/>
+</g>
+<g transform="rotate(-16 380 340)">
+  <rect x="210" y="250" width="340" height="200" rx="14" fill="#0B3B3C"/>
+  <g stroke="#14605C" stroke-width="5">
+    <path d="M295 250v200M380 250v200M465 250v200M210 316h340M210 384h340"/>
+  </g>
+</g>
+<rect x="356" y="420" width="26" height="130" rx="13" fill="#14605C"/>
+<rect x="286" y="536" width="166" height="26" rx="13" fill="#0B3B3C"/>
+<circle cx="150" cy="470" r="70" fill="#F4A386" opacity=".6"/>
+</svg>

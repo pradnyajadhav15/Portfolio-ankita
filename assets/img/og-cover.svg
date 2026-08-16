@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img">
+<rect width="1200" height="630" fill="#FDF3E9"/>
+<circle cx="1080" cy="90" r="240" fill="#FBDDCD"/>
+<circle cx="120" cy="580" r="180" fill="#F6CE7B" opacity=".6"/>
+<text x="90" y="250" font-family="Georgia,serif" font-size="94" font-weight="700" fill="#0B3B3C">Ankita Kolekar</text>
+<text x="94" y="316" font-family="Helvetica,Arial,sans-serif" font-size="30" fill="#14605C">Embedded &amp; Automotive Software Engineer</text>
+<rect x="94" y="368" width="640" height="4" rx="2" fill="#F4A386"/>
+<text x="94" y="436" font-family="Helvetica,Arial,sans-serif" font-size="26" fill="#0B3B3C" opacity=".75">C / C++ · Embedded Linux · CAN &amp; SocketCAN · IVI / CDC</text>
+<rect x="94" y="486" width="270" height="66" rx="33" fill="#0B3B3C"/>
+<text x="229" y="528" font-family="Helvetica,Arial,sans-serif" font-size="25" font-weight="700" fill="#FDF3E9" text-anchor="middle">View Portfolio</text>
+</svg>
