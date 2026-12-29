@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<rect width="400" height="300" fill="#F9E9D9"/>
+<g stroke="#0B3B3C" stroke-width="7" stroke-linecap="round">
+<path d="M160 60v30M200 60v30M240 60v30M160 210v30M200 210v30M240 210v30M110 110h30M110 150h30M110 190h30M260 110h30M260 150h30M260 190h30"/></g>
+<rect x="135" y="85" width="130" height="130" rx="18" fill="#0B3B3C"/>
+<text x="200" y="145" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#F6CE7B">ARM</text>
+<text x="200" y="174" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#FDF3E9">Cortex-M3</text>
+<circle cx="162" cy="108" r="6" fill="#F4A386"/>
+</svg>

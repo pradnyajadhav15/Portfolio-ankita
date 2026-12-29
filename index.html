@@ -121,6 +121,48 @@
   </div>
 </section>
 
+
+
+<!-- ========================= TOOLBOX ========================= -->
+<section class="toolbox" id="toolbox">
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>C</span><i>✦</i><span>C++</span><i>✦</i><span>Embedded C</span><i>✦</i><span>Python</span><i>✦</i><span>Embedded Linux</span><i>✦</i><span>SocketCAN</span><i>✦</i><span>CAN Protocol</span><i>✦</i><span>I2C · SPI · UART</span><i>✦</i><span>ARM Cortex-M3</span><i>✦</i><span>Raspberry Pi</span><i>✦</i><span>XGBoost</span><i>✦</i><span>OpenCV</span><i>✦</i>
+      <span>C</span><i>✦</i><span>C++</span><i>✦</i><span>Embedded C</span><i>✦</i><span>Python</span><i>✦</i><span>Embedded Linux</span><i>✦</i><span>SocketCAN</span><i>✦</i><span>CAN Protocol</span><i>✦</i><span>I2C · SPI · UART</span><i>✦</i><span>ARM Cortex-M3</span><i>✦</i><span>Raspberry Pi</span><i>✦</i><span>XGBoost</span><i>✦</i><span>OpenCV</span><i>✦</i>
+    </div>
+  </div>
+
+  <div class="toolbox__inner">
+    <div class="tool-group reveal">
+      <h3>Languages</h3>
+      <ul><li>C</li><li>C++</li><li>Embedded C</li><li>Python</li><li>Bash (Basic)</li></ul>
+    </div>
+    <div class="tool-group reveal">
+      <h3>Embedded &amp; Hardware</h3>
+      <ul><li>Raspberry Pi 3B+</li><li>Arduino</li><li>8051</li><li>ESP32</li><li>Cortex-M3 (LPC1768)</li><li>GPIO · ADC · PWM</li><li>Timers &amp; Interrupts</li></ul>
+    </div>
+    <div class="tool-group reveal">
+      <h3>Protocols &amp; Linux</h3>
+      <ul><li>CAN · SocketCAN · vCAN</li><li>I2C</li><li>SPI</li><li>UART</li><li>TCP/UDP Sockets</li><li>IPC &amp; Processes</li></ul>
+    </div>
+    <div class="tool-group reveal">
+      <h3>Automotive &amp; ML</h3>
+      <ul><li>IVI / CDC</li><li>AUTOSAR (Training)</li><li>ISO 26262</li><li>SIL Testing</li><li>XGBoost</li><li>OpenCV</li><li>TensorFlow · YOLO</li></ul>
+    </div>
+    <div class="tool-group reveal">
+      <h3>Tools</h3>
+      <ul><li>Git &amp; GitHub</li><li>VS Code</li><li>Keil µVision</li><li>Proteus</li><li>Arduino IDE</li></ul>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
 <!-- ========================= WORK ========================= -->
 <section class="work" id="work">
   <div class="panel reveal">
@@ -149,11 +191,11 @@
           <span class="card__go" aria-hidden="true">↗</span>
         </div>
         <div class="card__detail">
-          <p>Linux-based automotive fault detection and recovery framework for In-Vehicle Infotainment and Cockpit Domain Controller systems. A real-time telemetry pipeline over SocketCAN/vCAN classifies five states — Normal, Soft Hang, Hard Hang, Dead Hang and CAN Dropout — and triggers automated recovery.</p>
+          <p>Built as Engineering Project Lead, owning system architecture and ML model selection. A Linux-based automotive fault detection and recovery framework for In-Vehicle Infotainment and Cockpit Domain Controller systems. A real-time telemetry pipeline over SocketCAN/vCAN classifies five states — Normal, Soft Hang, Hard Hang, Dead Hang and CAN Dropout — and triggers automated recovery.</p>
           <ul class="card__facts">
-            <li><b>F1 &gt; 0.95</b> with XGBoost</li>
+            <li><b>0.95 F1</b> with XGBoost, best of four models</li>
             <li><b>100%</b> automated recovery</li>
-            <li>Patent filed · Paper accepted at ICEC2NT</li>
+            <li>Provisional patent filed · Paper accepted at ICEC2NT</li>
           </ul>
           <p class="card__stack">C++ · Python · SocketCAN · vCAN · XGBoost · Linux</p>
         </div>
@@ -175,28 +217,13 @@
           <p>A complete embedded vision pipeline — CSI camera interfacing, preprocessing, inference and live visualisation — running on a resource-constrained board. Evaluated across lighting conditions and object distances, with stress and performance testing.</p>
           <ul class="card__facts">
             <li>First Prize · Synergism 2K25</li>
-            <li>Tuned for on-device latency</li>
+            <li><b>0.857</b> precision · <b>0.77–0.87</b> F1</li>
           </ul>
           <p class="card__stack">Python · OpenCV · TensorFlow Lite · YOLOv5n</p>
         </div>
       </article>
 
-      <article class="card" data-cat="automotive" tabindex="0">
-        <div class="card__media">
-          <img src="assets/img/project-cruise.svg" alt="PID cruise control simulation" loading="lazy" />
-        </div>
-        <div class="card__body">
-          <div>
-            <h3>Cruise Control (PID)</h3>
-            <p>Closed-loop vehicle speed regulation</p>
-          </div>
-          <span class="card__go" aria-hidden="true">↗</span>
-        </div>
-        <div class="card__detail">
-          <p>Closed-loop cruise control simulation written in C using a PID control algorithm. Proportional, integral and derivative terms were tuned to minimise steady-state error and improve response stability under varying operating conditions.</p>
-          <p class="card__stack">C · Control Systems · PID Tuning</p>
-        </div>
-      </article>
+  
 
       <article class="card" data-cat="linux" tabindex="0">
         <div class="card__media">
@@ -215,22 +242,6 @@
         </div>
       </article>
 
-      <article class="card" data-cat="linux" tabindex="0">
-        <div class="card__media">
-          <img src="assets/img/project-ipc.svg" alt="Linux system programming and sockets" loading="lazy" />
-        </div>
-        <div class="card__body">
-          <div>
-            <h3>Linux Systems Lab</h3>
-            <p>Processes, IPC &amp; TCP/UDP sockets in C</p>
-          </div>
-          <span class="card__go" aria-hidden="true">↗</span>
-        </div>
-        <div class="card__detail">
-          <p>A working set of Linux system-programming exercises: process management, file handling, inter-process communication and TCP/UDP socket applications in C — the foundation the SentinelCAN telemetry layer was built on.</p>
-          <p class="card__stack">C · Linux · IPC · Sockets · Modern C++</p>
-        </div>
-      </article>
 
       <article class="card" data-cat="automotive" tabindex="0">
         <div class="card__media">
@@ -285,7 +296,7 @@
             <svg viewBox="0 0 24 24" fill="none"><rect x="2.5" y="4" width="19" height="13" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M8 20.5h8M12 17v3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M6.5 8.5h4M6.5 12h7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
           </span>
           <h3>Embedded Linux</h3>
-          <p>System programming in C — processes, file handling, IPC, TCP/UDP sockets and device-level debugging on Ubuntu.</p>
+          <p>System programming in C — processes, file handling, IPC, TCP/UDP sockets and debugging embedded systems on Linux.</p>
         </article>
 
         <article class="service reveal">
@@ -301,7 +312,7 @@
             <svg viewBox="0 0 24 24" fill="none"><rect x="7" y="7" width="10" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
           </span>
           <h3>Firmware in C/C++</h3>
-          <p>Embedded C and Modern C++ on 8051, ARM7 and Cortex-M3 (LPC1768) — GPIO, I2C, SPI, UART and sensor interfacing.</p>
+          <p>Embedded C and Modern C++ on Arduino and ARM Cortex-M3 (LPC1768) — GPIO, ADC, timers, PWM, interrupts, I2C, SPI and UART.</p>
         </article>
 
         <article class="service reveal">
@@ -330,23 +341,23 @@
 
         <article class="tl-item reveal">
           <span class="tl-dot" aria-hidden="true"></span>
-          <p class="tl-date">Feb 2026 — Present</p>
+          <p class="tl-date">Feb 2026 — Oct 2026</p>
           <h4>PG Diploma, Embedded &amp; Automotive Systems with AI</h4>
           <p class="tl-org">Cranes Varsity, Bangalore</p>
-          <p>Intensive hands-on training in C, C++ and DSA; pointers, dynamic memory, linked lists, stacks and queues. Linux system programming and socket applications in C, plus Modern C++ — smart pointers, <code>auto</code>, range-based loops. Now moving into ARM Cortex-M3 (LPC1768), CAN, AUTOSAR and RTOS, targeting completion by Aug 2026.</p>
+          <p>Hands-on training in C, C++ and DSA, Linux system programming, TCP/UDP socket applications and Modern C++. Implemented bare-metal firmware on ARM Cortex-M3 (LPC1768), with work on CAN, AUTOSAR concepts and RTOS.</p>
         </article>
 
         <article class="tl-item reveal">
           <span class="tl-dot" aria-hidden="true"></span>
           <p class="tl-date">Jan 2025 — Feb 2025</p>
-          <h4>Embedded Systems &amp; IoT Intern</h4>
+          <h4>Embedded Systems &amp; IoT Intern (Part-time)</h4>
           <p class="tl-org">CSM Technologies, Pune</p>
           <p>Built Python applications on Raspberry Pi 3B+ for GPIO interfacing and hardware control — installing Raspberry Pi OS, configuring GPIO, and validating LEDs, DC motors and camera modules end to end.</p>
         </article>
 
         <article class="tl-item reveal">
           <span class="tl-dot" aria-hidden="true"></span>
-          <p class="tl-date">Nov 2024 — Feb 2025</p>
+          <p class="tl-date">Jun 2024 — Aug 2024</p>
           <h4>Embedded Systems Intern</h4>
           <p class="tl-org">Acmegrade (Online)</p>
           <p>Embedded systems and IoT fundamentals through simulation-based learning, including an 8051 traffic light controller and hands-on exposure to Arduino, ESP32, sensors and peripheral interfacing.</p>
@@ -374,11 +385,11 @@
 
         <h3 class="timeline__label timeline__label--gap reveal">Certifications</h3>
         <ul class="certs reveal">
+          <li>PG Diploma, Embedded Systems &amp; Automotive AI — Cranes Varsity</li>
           <li>Embedded C &amp; AUTOSAR Overview — Udemy</li>
           <li>Embedded Systems &amp; IoT — CSM Technologies</li>
           <li>Embedded for Beginners — NIELIT</li>
-          <li>Automation &amp; Scripting with Python — Microsoft (Coursera)</li>
-          <li>Advanced Python Development Techniques — Coursera</li>
+                    <li>Advanced Python Development Techniques — Coursera</li>
           <li>Project Development in Python — Coursera</li>
           <li>Python Programming Fundamentals — Coursera</li>
         </ul>
@@ -387,45 +398,13 @@
   </div>
 </section>
 
-<!-- ========================= TOOLBOX ========================= -->
-<section class="toolbox" id="toolbox">
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee__track">
-      <span>C</span><i>✦</i><span>C++</span><i>✦</i><span>Embedded C</span><i>✦</i><span>Python</span><i>✦</i><span>Embedded Linux</span><i>✦</i><span>SocketCAN</span><i>✦</i><span>CAN Protocol</span><i>✦</i><span>I2C · SPI · UART</span><i>✦</i><span>ARM Cortex-M3</span><i>✦</i><span>Raspberry Pi</span><i>✦</i><span>XGBoost</span><i>✦</i><span>OpenCV</span><i>✦</i>
-      <span>C</span><i>✦</i><span>C++</span><i>✦</i><span>Embedded C</span><i>✦</i><span>Python</span><i>✦</i><span>Embedded Linux</span><i>✦</i><span>SocketCAN</span><i>✦</i><span>CAN Protocol</span><i>✦</i><span>I2C · SPI · UART</span><i>✦</i><span>ARM Cortex-M3</span><i>✦</i><span>Raspberry Pi</span><i>✦</i><span>XGBoost</span><i>✦</i><span>OpenCV</span><i>✦</i>
-    </div>
-  </div>
-
-  <div class="toolbox__inner">
-    <div class="tool-group reveal">
-      <h3>Languages</h3>
-      <ul><li>C</li><li>C++</li><li>Embedded C</li><li>Python</li><li>Bash</li></ul>
-    </div>
-    <div class="tool-group reveal">
-      <h3>Embedded &amp; Hardware</h3>
-      <ul><li>Raspberry Pi 3B+</li><li>Arduino</li><li>8051</li><li>ARM7</li><li>Cortex-M3 (LPC1768)</li><li>GPIO &amp; Sensors</li></ul>
-    </div>
-    <div class="tool-group reveal">
-      <h3>Protocols &amp; Linux</h3>
-      <ul><li>CAN · SocketCAN · vCAN</li><li>I2C</li><li>SPI</li><li>UART</li><li>TCP/UDP Sockets</li><li>IPC &amp; Processes</li></ul>
-    </div>
-    <div class="tool-group reveal">
-      <h3>Automotive &amp; ML</h3>
-      <ul><li>IVI / CDC</li><li>AUTOSAR (Training)</li><li>ISO 26262</li><li>XGBoost</li><li>OpenCV</li><li>TensorFlow · YOLO</li></ul>
-    </div>
-    <div class="tool-group reveal">
-      <h3>Tools</h3>
-      <ul><li>Git &amp; GitHub</li><li>VS Code</li><li>Keil µVision</li><li>Proteus</li><li>Arduino IDE</li></ul>
-    </div>
-  </div>
-</section>
 
 <!-- ========================= RECOGNITION ========================= -->
 <section class="recognition">
   <div class="recognition__card reveal">
     <div class="recognition__quote">
       <span class="quote-mark" aria-hidden="true">“</span>
-      <p>Fault Detection and Evading of Screen Hang Issues in IVI and CDC using ADAS — accepted at the ICEC2NT college conference, with a patent filed for the SentinelCAN recovery system.</p>
+      <p>Fault Detection and Evading of Screen Hang Issues in IVI and CDC using ADAS — accepted at the ICEC2NT college conference, with a provisional patent application filed for the IVI/CDC fault detection and recovery system.</p>
       <div class="recognition__by">
         <span class="recognition__avatar" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none"><path d="M6 4h9l3 3v13H6z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M14.5 4v3.5H18M9 12h6M9 15.5h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
@@ -438,9 +417,9 @@
     </div>
 
     <div class="stats">
-      <div class="stat"><b data-count="6" data-suffix="+">6+</b><span>Projects<br />Built</span></div>
-      <div class="stat"><b data-count="7" data-suffix="+">7+</b><span>Certifications<br />Earned</span></div>
-      <div class="stat"><b data-count="1" data-suffix="">1</b><span>Patent<br />Filed</span></div>
+      <div class="stat"><b data-count="6" data-suffix="">6</b><span>Projects<br />Built</span></div>
+      <div class="stat"><b data-count="7" data-suffix="">7</b><span>Certifications<br />Earned</span></div>
+      <div class="stat"><b data-count="1" data-suffix="">1</b><span>Provisional<br />Patent</span></div>
     </div>
 
     <ul class="recognition__list reveal">
@@ -499,7 +478,7 @@
           <svg viewBox="0 0 24 24" fill="none"><rect x="2.5" y="5" width="19" height="14" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="m3.5 7 8.5 6 8.5-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
         </a>
       </div>
-      <p class="footer__note">Open to embedded software, automotive and Linux systems roles.</p>
+      <p class="footer__note">Open to embedded engineer, firmware Engineer, c++ developer, embedded linux engineer roles. </p>
     </div>
   </div>
 
